@@ -1,19 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Oxly support</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.5; max-width: 40rem; margin: 2rem auto; padding: 0 1.25rem; color: #14201c; }
-    h1 { font-size: 1.75rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oxly Support</title>
+<meta name="description" content="Help with Oxly: predictions, reminders, sharing and your account.">
+<style>
+  :root {
+    --text: #1d1d1f; --muted: #6e6e73; --bg: #ffffff; --card: #f5f5f7; --line: #e5e5ea;
+    --accent: #3d5afe; --note-bg: #fff8e6; --note-line: #f2c94c; --todo-bg: #ffe3e3; --todo-text: #9b1c1c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #f5f5f7; --muted: #a1a1a6; --bg: #111113; --card: #1c1c1f; --line: #2c2c30;
+      --accent: #8c9eff; --note-bg: #2a2417; --note-line: #8a6d1f; --todo-bg: #3b1c1c; --todo-text: #ffb4b4;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 700px; margin: 0 auto; padding: 56px 24px 72px; }
+  header { margin-bottom: 28px; }
+  .brand { font-weight: 600; color: var(--accent); letter-spacing: 0.02em; text-transform: uppercase; font-size: 13px; }
+  h1 { font-size: 36px; line-height: 1.15; margin: 6px 0 8px; letter-spacing: -0.02em; }
+  .lead { color: var(--muted); margin: 0; }
+  h2 { font-size: 22px; margin: 40px 0 10px; letter-spacing: -0.01em; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  .contact { background: var(--card); border-radius: 14px; padding: 20px 22px; margin: 24px 0 8px; }
+  .contact h2 { margin-top: 0; font-size: 18px; }
+  .contact p:last-child { margin-bottom: 0; }
+  .note { background: var(--note-bg); border-left: 4px solid var(--note-line); border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
+  .note p { margin: 0; }
+  details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+  details:first-of-type { border-top: 1px solid var(--line); }
+  summary { cursor: pointer; font-weight: 600; list-style: none; position: relative; padding-right: 28px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 4px; top: -2px; font-size: 22px; font-weight: 400; color: var(--muted); }
+  details[open] summary::after { content: "–"; }
+  details p { margin: 10px 0 0; }
+  .todo { background: var(--todo-bg); color: var(--todo-text); padding: 1px 6px; border-radius: 5px; font-weight: 600; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; display: flex; gap: 20px; flex-wrap: wrap; }
+  @media (max-width: 520px) { h1 { font-size: 30px; } main { padding-top: 36px; } }
+</style>
 </head>
 <body>
-  <h1>Oxly support</h1>
-  <p>Oxly is a guide for the day. It is not medical advice.</p>
-  <p>Feed and medicine reminders are changed in Reminders. Quiet hours run from 10 pm to 6 am. Sleep and nursing alerts are in App preferences.</p>
-  <p>The privacy policy describes what stays on the phone and what is copied to a signed-in account.</p>
-  <p><a href="privacy.html">Privacy policy</a></p>
+<main>
+  <header>
+    <div class="brand">Oxly</div>
+    <h1>Support</h1>
+    <p class="lead">Help with predictions, reminders, sharing and your account.</p>
+  </header>
+
+  <div class="note">
+    <p><strong>Oxly is a guide for the day. It is not medical advice.</strong> If you are worried about your baby's health, talk to a doctor. In an emergency, call your local emergency number.</p>
+  </div>
+
+  <section class="contact" aria-label="Contact">
+    <h2>Contact us</h2>
+    <p>Email <span class="todo">add your support email</span>. Please include your phone model and what you were doing when the problem happened.</p>
+  </section>
+
+  <h2>Getting started</h2>
+  <p>When you set up Oxly, it asks for your baby's name and birth date, when they last woke up, and their usual bedtime and morning wake-up time. Oxly then plans the day's naps and shows the next one.</p>
+
+  <h2>Reminders and alerts</h2>
+  <ul>
+    <li><strong>Feed and medicine reminders</strong> are changed in <strong>Reminders</strong>.</li>
+    <li><strong>Quiet hours</strong> run from 10 pm to 6 am.</li>
+    <li><strong>Sleep and nursing alerts</strong> are in <strong>App preferences</strong>.</li>
+  </ul>
+
+  <h2>Signing in and a second phone</h2>
+  <p>Your logs are stored on your phone. Sign in with Apple or Google and Oxly copies them to your account, so a second phone can catch up.</p>
+
+  <h2>Sharing with a partner or caregiver</h2>
+  <p>A caregiver signs up, enters an invite code, and then sees that baby's logs. You can stop sharing by signing out.</p>
+
+  <h2>Purchases and trials</h2>
+  <p>A device id stays with your account so a purchase or trial can be recognised on this phone.</p>
+
+  <h2>Common questions</h2>
+  <details>
+    <summary>Why did the next nap time change?</summary>
+    <p>Oxly updates its estimate every time you log a sleep, feed or wake-up. A short nap or an early wake-up moves the next one a little, and the rest of the day is spread out again so it still ends at bedtime.</p>
+  </details>
+  <details>
+    <summary>What does "Starting estimate" mean?</summary>
+    <p>Until Oxly has about a week of your logs, its times come from your baby's age and the times you gave when you set up. After that, the label changes to the baby's own last 7 days.</p>
+  </details>
+  <details>
+    <summary>What does "Ready for sleep now" mean?</summary>
+    <p>Your baby has been awake longer than usual for this part of the day. It is a good time to start winding down.</p>
+  </details>
+  <details>
+    <summary>Why doesn't my newborn get nap times?</summary>
+    <p>Nap estimates start at 8 weeks. Before that, sleep is too irregular to estimate well. For babies born early, Oxly counts from the corrected age.</p>
+  </details>
+  <details>
+    <summary>Is my data private?</summary>
+    <p>Oxly does not sell your information or track you across other companies' apps. The <a href="privacy.html">privacy policy</a> describes what stays on your phone and what is copied to a signed-in account.</p>
+  </details>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a>
+    <span>© 2026 Oxly</span>
+  </footer>
+</main>
 </body>
 </html>

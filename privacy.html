@@ -1,21 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Oxly privacy policy</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.5; max-width: 40rem; margin: 2rem auto; padding: 0 1.25rem; color: #14201c; }
-    h1 { font-size: 1.75rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oxly Privacy Policy</title>
+<meta name="description" content="How Oxly handles your baby's logs, your account and your device.">
+<style>
+  :root {
+    --text: #1d1d1f; --muted: #6e6e73; --bg: #ffffff; --card: #f5f5f7; --line: #e5e5ea;
+    --accent: #3d5afe; --note-bg: #fff8e6; --note-line: #f2c94c; --todo-bg: #ffe3e3; --todo-text: #9b1c1c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #f5f5f7; --muted: #a1a1a6; --bg: #111113; --card: #1c1c1f; --line: #2c2c30;
+      --accent: #8c9eff; --note-bg: #2a2417; --note-line: #8a6d1f; --todo-bg: #3b1c1c; --todo-text: #ffb4b4;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 700px; margin: 0 auto; padding: 56px 24px 72px; }
+  header { margin-bottom: 32px; }
+  .brand { font-weight: 600; color: var(--accent); letter-spacing: 0.02em; text-transform: uppercase; font-size: 13px; }
+  h1 { font-size: 36px; line-height: 1.15; margin: 6px 0 8px; letter-spacing: -0.02em; }
+  .updated { color: var(--muted); font-size: 15px; margin: 0; }
+  h2 { font-size: 22px; margin: 40px 0 10px; letter-spacing: -0.01em; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  .summary { background: var(--card); border-radius: 14px; padding: 20px 22px; margin: 24px 0 8px; }
+  .summary h2 { margin-top: 0; font-size: 18px; }
+  .summary ul { margin-bottom: 0; }
+  .note { background: var(--note-bg); border-left: 4px solid var(--note-line); border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
+  .note p { margin: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: 0.03em; }
+  .todo { background: var(--todo-bg); color: var(--todo-text); padding: 1px 6px; border-radius: 5px; font-weight: 600; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; display: flex; gap: 20px; flex-wrap: wrap; }
+  @media (max-width: 520px) { h1 { font-size: 30px; } main { padding-top: 36px; } table { font-size: 14px; } }
+</style>
 </head>
 <body>
-  <h1>Oxly privacy policy</h1>
-  <p>Oxly is a guide for the day. It is not medical advice.</p>
-  <p>Logs are stored on this phone. When you are signed in, Oxly copies them to your account so a second phone can catch up.</p>
-  <p>Sign-in uses Apple or Google. Oxly stores the account id with the baby's name and the logs. An invite code shares the baby's name with the person who joins. You can stop sharing by signing out.</p>
-  <p>Oxly uses the logs to estimate the next sleep, feed, diaper, and cry. Those estimates stay in the app. Oxly does not sell this information and does not use it to track you across other companies' apps.</p>
-  <p>A device id stays with the account so a purchase or trial can be recognised on this phone.</p>
-  <p><a href="support.html">Support</a></p>
+<main>
+  <header>
+    <div class="brand">Oxly</div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 5 December 2026</p>
+  </header>
+
+  <div class="note">
+    <p><strong>Oxly is a guide for the day. It is not medical advice.</strong> If you are worried about your baby's health, talk to a doctor.</p>
+  </div>
+
+  <section class="summary" aria-label="Summary">
+    <h2>In short</h2>
+    <ul>
+      <li>Your logs are stored on your phone.</li>
+      <li>When you sign in, Oxly copies them to your account so a second phone can catch up.</li>
+      <li>Oxly uses your logs only to show your baby's day and estimate what comes next. Those estimates stay in the app.</li>
+      <li>Oxly does not sell your information and does not track you across other companies' apps.</li>
+    </ul>
+  </section>
+
+  <h2>What Oxly stores</h2>
+  <table>
+    <thead><tr><th>Information</th><th>Where it comes from</th><th>Why Oxly keeps it</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Your baby's details: name, birth date, usual bedtime and wake-up time</td>
+        <td>You enter them when you set up Oxly</td>
+        <td>To show your baby's day and estimate their routine</td>
+      </tr>
+      <tr>
+        <td>Logs: sleep, feeds, diapers, crying, medicine, temperature, pumping and solids</td>
+        <td>You add them in the app</td>
+        <td>To show history and estimate the next sleep, feed, diaper and cry</td>
+      </tr>
+      <tr>
+        <td>Account id</td>
+        <td>Sign in with Apple or Google</td>
+        <td>To link your baby's name and logs to your account</td>
+      </tr>
+      <tr>
+        <td>Device id</td>
+        <td>Your phone</td>
+        <td>Kept with your account so a purchase or trial can be recognised on this phone</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>How Oxly uses your information</h2>
+  <ul>
+    <li><strong>Showing your logs</strong> and your baby's day.</li>
+    <li><strong>Estimating what comes next</strong>, such as the next sleep, feed, diaper and cry. The estimates are worked out from your own logs and stay in the app.</li>
+    <li><strong>Keeping a second phone up to date</strong> when you are signed in.</li>
+    <li><strong>Recognising a purchase or trial</strong> on this phone.</li>
+  </ul>
+  <p>Oxly does not sell your information, does not share it with advertisers, and does not use it to track you across other companies' apps or websites.</p>
+
+  <h2>Where your information is kept</h2>
+  <p>Your logs are stored on your phone. When you are signed in, Oxly copies them to your account so a second phone can catch up. Account data is stored with Supabase, which provides Oxly's sign-in and database.</p>
+
+  <h2>Signing in</h2>
+  <p>You can sign in with Apple or Google. Oxly stores your account id with your baby's name and logs. Apple and Google handle the sign-in itself under their own privacy policies.</p>
+
+  <h2>Sharing with a partner or caregiver</h2>
+  <p>A caregiver signs up, enters an invite code, and then sees that baby's name and logs. You can stop sharing by signing out.</p>
+
+  <h2>Purchases and trials</h2>
+  <p>A device id stays with your account so a purchase or trial can be recognised on this phone. Payments are handled by Apple through the App Store. Oxly never receives your card details.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li><strong>Stop sharing:</strong> sign out. Signing out keeps the logs on this phone.</li>
+    <li><strong>Delete your data:</strong> open Family, tap Edit, then Delete account. That removes the signed-in account and the logs on this phone.</li>
+    <li><strong>Notifications:</strong> change feed and medicine reminders in Reminders, and sleep and nursing alerts in App preferences.</li>
+  </ul>
+
+  <h2>Children's privacy</h2>
+  <p>Oxly is made for parents and caregivers. Information about a baby is entered by their parent or caregiver, and is used only to help them follow the baby's day.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new "Last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <span class="todo">add your support email</span>.</p>
+
+  <footer>
+    <a href="support.html">Support</a>
+    <span>© 2026 Oxly</span>
+  </footer>
+</main>
 </body>
 </html>
