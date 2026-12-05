@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Oxly Terms of Use</title>
-<meta name="description" content="Terms for using Oxly, including logs, estimates, and Oxly Plus.">
+<meta name="description" content="The terms for using Oxly, including subscriptions, sharing and estimates.">
 <style>
   :root {
     --text: #1d1d1f; --muted: #6e6e73; --bg: #ffffff; --card: #f5f5f7; --line: #e5e5ea;
-    --accent: #3d5afe; --note-bg: #fff8e6; --note-line: #f2c94c;
+    --accent: #3d5afe; --note-bg: #fff8e6; --note-line: #f2c94c; --todo-bg: #ffe3e3; --todo-text: #9b1c1c;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --text: #f5f5f7; --muted: #a1a1a6; --bg: #111113; --card: #1c1c1f; --line: #2c2c30;
-      --accent: #8c9eff; --note-bg: #2a2417; --note-line: #8a6d1f;
+      --accent: #8c9eff; --note-bg: #2a2417; --note-line: #8a6d1f; --todo-bg: #3b1c1c; --todo-text: #ffb4b4;
     }
   }
   * { box-sizing: border-box; }
@@ -31,8 +31,13 @@
   p, li { margin: 0 0 12px; }
   ul { padding-left: 22px; margin: 0 0 12px; }
   a { color: var(--accent); text-underline-offset: 3px; }
+  .summary { background: var(--card); border-radius: 14px; padding: 20px 22px; margin: 24px 0 8px; }
+  .summary h2 { margin-top: 0; font-size: 18px; }
+  .summary ul { margin-bottom: 0; }
   .note { background: var(--note-bg); border-left: 4px solid var(--note-line); border-radius: 10px; padding: 14px 18px; margin: 20px 0; }
-  .note p { margin: 0; }
+  .note p { margin: 0 0 8px; }
+  .note p:last-child { margin: 0; }
+  .todo { background: var(--todo-bg); color: var(--todo-text); padding: 1px 6px; border-radius: 5px; font-weight: 600; }
   footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; display: flex; gap: 20px; flex-wrap: wrap; }
   @media (max-width: 520px) { h1 { font-size: 30px; } main { padding-top: 36px; } }
 </style>
@@ -45,33 +50,82 @@
     <p class="updated">Last updated: 5 December 2026</p>
   </header>
 
+  <p>These terms are an agreement between you and <span class="todo">your name or company</span> ("we", "us"), the maker of Oxly. By downloading or using Oxly, you agree to them. If you do not agree, please do not use Oxly.</p>
+
+  <section class="summary" aria-label="Summary">
+    <h2>In short</h2>
+    <ul>
+      <li>Oxly is a guide for the day, not medical advice.</li>
+      <li>Its times are estimates from your logs and your baby's age, and they can be wrong.</li>
+      <li>Your logs belong to you.</li>
+      <li>Subscriptions renew automatically until you cancel them in your Apple account settings.</li>
+    </ul>
+  </section>
+
+  <h2>1. Not medical advice</h2>
   <div class="note">
-    <p><strong>Oxly is a guide for the day. It is not medical advice.</strong> The windows it shows are estimates from the logs you keep. If you are worried about your baby's health, talk to a doctor.</p>
+    <p><strong>Oxly is a guide for the day. It is not medical advice</strong>, and it does not diagnose, treat or prevent any condition.</p>
+    <p>Always follow your doctor's advice about your baby's sleep, feeding, medicine and health. If you think your baby is unwell, contact a doctor. In an emergency, call your local emergency number.</p>
   </div>
 
-  <h2>Using Oxly</h2>
-  <p>Oxly helps a parent or caregiver follow a baby's day. You enter the logs. By continuing, you accept these terms and the <a href="privacy.html">privacy policy</a>.</p>
+  <h2>2. Estimates can be wrong</h2>
+  <p>Oxly estimates things like the next sleep, feed and diaper change from your baby's age and the logs you add. Every baby is different, and estimates depend on what you log, so they will sometimes be wrong. Use them as a guide alongside your own judgement and your baby's cues.</p>
+  <p>Medicine reminders and medicine times in Oxly only repeat what you have logged or set. Oxly never tells you what medicine to give or how much.</p>
 
-  <h2>Your logs</h2>
-  <p>You keep the logs. They are stored on this phone. When you are signed in, Oxly copies them to your account so a second phone can catch up. Signing out leaves them on this phone.</p>
-  <p>A caregiver who signs up and enters an invite code can see that baby's name and logs. You can stop sharing by signing out.</p>
-  <p>To delete the account and the logs on this phone, open Family, tap Edit, then Delete account.</p>
+  <h2>3. Who can use Oxly</h2>
+  <p>Oxly is for parents and caregivers aged 18 or over. You are responsible for the information you enter, and for making sure you are allowed to enter information about the baby you track.</p>
 
-  <h2>Estimates</h2>
-  <p>Oxly uses the logs to estimate the next sleep, feed, diaper, and cry. Those estimates stay in the app. They can change when you add or edit a log. They are not a promise about when a baby will sleep, feed, or cry.</p>
+  <h2>4. Your account</h2>
+  <p>You can use Oxly on one phone without signing in. If you sign in with Apple or Google, Oxly copies your logs to your account so a second phone can catch up. Signing out leaves your logs on this phone. Keep your sign-in secure: you are responsible for what happens in your account.</p>
 
-  <h2>What stays free</h2>
-  <p>Logging, feed reminders, and medicine reminders stay free. Quiet hours run from 10 pm to 6 am. Sleep and nursing alerts are in App preferences.</p>
+  <h2>5. Sharing with others</h2>
+  <p>An invite code lets another person join and see your baby's name and logs. Only share it with people you trust. You can stop sharing at any time by signing out.</p>
 
-  <h2>Oxly Plus</h2>
-  <p>Oxly Plus adds the personal sleep plan, sleep window reminders, and manual wake windows. It is a yearly subscription. A 14-day free trial is offered when you start it. The price is shown in the app before you confirm.</p>
-  <p>Payment is charged to your Apple ID. The App Store handles the payment. Oxly does not receive your card details. The subscription renews each year until you cancel.</p>
-  <p>You can cancel in your App Store subscription settings. Oxly Plus runs until the current period ends. After that you lose the personal sleep plan, sleep window reminders, and manual mode. Cancelling leaves the logs, feed reminders, and medicine reminders in place.</p>
+  <h2>6. Your logs</h2>
+  <p>The logs and details you enter remain yours. You allow us to store and process them only to run Oxly for you: to show your logs, work out estimates, send the reminders you turn on, and keep your phones in sync. How we handle them is described in the <a href="privacy.html">Privacy Policy</a>.</p>
 
-  <h2>Changes</h2>
-  <p>If these terms change, the new version will be posted on this page with a new "Last updated" date.</p>
+  <h2>7. Subscriptions and free trials</h2>
+  <ul>
+    <li><strong>Oxly Plus</strong> adds the personal sleep plan, sleep window reminders and manual wake windows. It is a yearly subscription with a 14-day free trial. The price is shown in the app before you subscribe.</li>
+    <li>Payment is charged to your Apple account when you confirm the purchase.</li>
+    <li>Subscriptions renew automatically unless you turn off auto-renew at least 24 hours before the end of the current period. Your account is charged for the renewal within the 24 hours before the period ends.</li>
+    <li>The free trial turns into a paid yearly subscription when it ends, unless you cancel at least 24 hours before it ends.</li>
+    <li>You can manage or cancel a subscription in your Apple account settings (Settings → your name → Subscriptions). After you cancel, Oxly Plus runs until the current period ends. Your logs, feed reminders and medicine reminders stay in place.</li>
+    <li>Refunds are handled by Apple under Apple's policies.</li>
+    <li>A device id stays with your account so a purchase or trial can be recognised on this phone.</li>
+  </ul>
 
-  <h2>Contact</h2>
+  <h2>8. Acceptable use</h2>
+  <p>Please do not:</p>
+  <ul>
+    <li>use Oxly against the law or to harm anyone;</li>
+    <li>try to access other people's data or accounts;</li>
+    <li>copy, change, reverse engineer or resell the app, except where the law allows; or</li>
+    <li>disrupt Oxly or the systems it runs on.</li>
+  </ul>
+
+  <h2>9. Changes to Oxly</h2>
+  <p>We may update, change or stop features of Oxly. If we stop a paid feature you have subscribed to, we will tell you in the app.</p>
+
+  <h2>10. Ending your use</h2>
+  <p>You can stop using Oxly at any time, and delete your account: open <strong>Family</strong>, tap <strong>Edit</strong>, then <strong>Delete account</strong>. This deletes your account, the logs saved to your account, and the logs on this phone. We may suspend an account that breaks these terms.</p>
+
+  <h2>11. No warranty</h2>
+  <p>Oxly is provided "as is" and "as available". To the extent the law allows, we make no promise that Oxly will be uninterrupted, error-free, or that its estimates will be accurate.</p>
+
+  <h2>12. Limitation of liability</h2>
+  <p>To the extent the law allows, we are not liable for indirect or consequential loss, or for decisions made on the basis of Oxly's estimates. Our total liability for any claim is limited to the amount you paid for Oxly in the 12 months before the claim. Nothing in these terms limits liability that cannot be limited by law, or your rights as a consumer.</p>
+
+  <h2>13. Apple</h2>
+  <p>These terms are between you and us, not Apple. Apple is not responsible for Oxly or its content and has no duty to provide support for it. Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them. Where these terms do not cover something, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's Standard End User License Agreement</a> applies.</p>
+
+  <h2>14. Governing law</h2>
+  <p>These terms are governed by the laws of <span class="todo">your country (and state, if relevant)</span>, without affecting any consumer protection rights you have where you live.</p>
+
+  <h2>15. Changes to these terms</h2>
+  <p>If these terms change, we will post the new version on this page with a new "Last updated" date. For important changes, we will also tell you in the app. Using Oxly after a change means you accept the new terms.</p>
+
+  <h2>16. Contact</h2>
   <p>Questions about these terms: <a href="mailto:founder@xelron.in">founder@xelron.in</a>.</p>
 
   <footer>
